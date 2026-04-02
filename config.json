@@ -1,0 +1,65 @@
+{
+  "salary_minimum": {
+    "annual": 100000,
+    "hourly": 50
+  },
+  "salary_targets": {
+    "annual_standard": 120000,
+    "annual_senior": 150000,
+    "annual_director": 180000,
+    "hourly_standard": 60,
+    "hourly_senior": 85
+  },
+  "application_priorities": [
+    {
+      "tier": 1,
+      "label": "Remote + AI/ML",
+      "description": "Remote roles with AI/ML focus (highest priority)"
+    },
+    {
+      "tier": 2,
+      "label": "Remote",
+      "description": "Remote roles without AI focus"
+    },
+    {
+      "tier": 3,
+      "label": "Hybrid + AI/ML",
+      "description": "Hybrid roles with AI/ML focus"
+    },
+    {
+      "tier": 4,
+      "label": "Hybrid",
+      "description": "Hybrid roles without AI focus (lowest priority)"
+    }
+  ],
+  "do_not_apply_companies": [],
+  "search_keywords": [
+    "YOUR_TARGET_ROLE_1",
+    "YOUR_TARGET_ROLE_2",
+    "YOUR_TARGET_ROLE_3"
+  ],
+  "search_locations": [
+    "United States",
+    "Remote"
+  ],
+  "work_type_preference": ["remote", "hybrid", "onsite"],
+  "max_apps_per_session": 25,
+  "platforms": {
+    "linkedin": {
+      "enabled": true,
+      "easy_apply_only": false,
+      "resume_variant": "senior",
+      "notes": "LinkedIn always uses your senior resume variant"
+    },
+    "indeed": {
+      "enabled": true,
+      "resume_variant": "standard",
+      "notes": "Indeed routes resume by role level"
+    }
+  },
+  "role_filter": {
+    "ic_only": true,
+    "skip_people_manager": true,
+    "notes": "Set ic_only to false if you want people manager roles too"
+  }
+}

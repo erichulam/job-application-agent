@@ -1,0 +1,30 @@
+# User data (contains personal info — never commit)
+profile.json
+applications_log.json
+application_responses.json
+session_state.json
+job_queue.json
+saved_jobs_queue.json
+
+# Screenshots
+screenshots/
+
+# Resumes (contain personal info)
+resumes/*.pdf
+resumes/*.doc
+resumes/*.docx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env

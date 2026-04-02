@@ -1,0 +1,108 @@
+{
+  "personal": {
+    "first_name": "YOUR_FIRST_NAME",
+    "last_name": "YOUR_LAST_NAME",
+    "email": "YOUR_EMAIL@example.com",
+    "phone": "YOUR_PHONE_NUMBER",
+    "location": "YOUR_CITY, YOUR_STATE",
+    "city": "YOUR_CITY",
+    "state": "YOUR_STATE",
+    "zip_code": "YOUR_ZIP_CODE",
+    "linkedin_url": "https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG/",
+    "portfolio_url": "",
+    "website": ""
+  },
+  "professional": {
+    "current_title": "YOUR_CURRENT_JOB_TITLE",
+    "years_experience": "YOUR_YEARS_OF_EXPERIENCE",
+    "summary": "YOUR_PROFESSIONAL_SUMMARY — 2-3 sentences highlighting your experience, key skills, and notable achievements.",
+    "desired_roles": ["YOUR_TARGET_ROLE_1", "YOUR_TARGET_ROLE_2", "YOUR_TARGET_ROLE_3"],
+    "desired_salary_range": "",
+    "willing_to_relocate": true,
+    "remote_preference": "Remote",
+    "start_date": "Immediately"
+  },
+  "work_history": [
+    {
+      "company": "YOUR_MOST_RECENT_COMPANY",
+      "title": "YOUR_JOB_TITLE",
+      "start_date": "Mon YYYY",
+      "end_date": "Present",
+      "current": true,
+      "description": "Brief description of role, responsibilities, and key achievements. Include metrics where possible (e.g., 'increased revenue by 30%')."
+    },
+    {
+      "company": "YOUR_PREVIOUS_COMPANY",
+      "title": "YOUR_JOB_TITLE",
+      "start_date": "Mon YYYY",
+      "end_date": "Mon YYYY",
+      "current": false,
+      "description": "Brief description of role, responsibilities, and key achievements."
+    },
+    {
+      "company": "YOUR_EARLIEST_RELEVANT_COMPANY",
+      "title": "YOUR_JOB_TITLE",
+      "start_date": "Mon YYYY",
+      "end_date": "Mon YYYY",
+      "current": false,
+      "description": "Brief description of role, responsibilities, and key achievements."
+    }
+  ],
+  "education": [
+    {
+      "institution": "YOUR_UNIVERSITY_NAME",
+      "degree": "YOUR_DEGREE (e.g., B.S., M.S., MBA)",
+      "field": "YOUR_FIELD_OF_STUDY",
+      "graduation_date": "YYYY"
+    }
+  ],
+  "skills": [
+    "Skill 1 (e.g., Python)",
+    "Skill 2 (e.g., Project Management)",
+    "Skill 3 (e.g., Data Analysis)",
+    "Skill 4 (e.g., SQL)",
+    "Skill 5 (e.g., Agile/Scrum)",
+    "Skill 6 (e.g., Figma)",
+    "Skill 7 (e.g., AWS)",
+    "Skill 8 (e.g., Communication)",
+    "Skill 9 (e.g., Leadership)",
+    "Skill 10 (e.g., Strategic Planning)"
+  ],
+  "certifications": [
+    "YOUR_CERTIFICATION_1 (e.g., PMP, AWS Solutions Architect, Google Analytics)",
+    "YOUR_CERTIFICATION_2 (remove if none)"
+  ],
+  "legal": {
+    "work_authorization": "YOUR_WORK_AUTHORIZATION (e.g., Authorized to work in the US, H-1B, etc.)",
+    "sponsorship_needed": "Yes or No",
+    "us_citizen": "",
+    "veteran_status": "Yes or No",
+    "disability_status": "Yes or No",
+    "gender": "YOUR_GENDER (Male, Female, Non-binary, Prefer not to say)",
+    "race_ethnicity": "YOUR_RACE_ETHNICITY (e.g., White, Black, Asian, Hispanic, Two or more, Prefer not to say)"
+  },
+  "screening_answers": {
+    "willing_to_travel": "Yes or No",
+    "background_check_consent": "Yes or No",
+    "drug_test_consent": "Yes or No",
+    "non_compete": "No",
+    "referred_by": ""
+  },
+  "resumes": {
+    "standard": "resumes/YOUR_RESUME_FILENAME.pdf",
+    "leadership": "resumes/YOUR_SENIOR_RESUME_FILENAME.pdf"
+  },
+  "resume_routing": {
+    "standard": {
+      "file": "resumes/YOUR_RESUME_FILENAME.pdf",
+      "use_when": "General applications, mid-level roles, contract positions, staffing agencies.",
+      "email": "YOUR_EMAIL@example.com"
+    },
+    "senior": {
+      "file": "resumes/YOUR_SENIOR_RESUME_FILENAME.pdf",
+      "use_when": "Senior roles, leadership positions, FAANG/growth-stage companies, AI/ML-focused roles.",
+      "email": "YOUR_EMAIL@example.com"
+    }
+  },
+  "cover_letter_base": ""
+}
